@@ -1,24 +1,79 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>code</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Swetha's Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="code.css"/>
 </head>
 <body>
-    <nav class="w-full h-20 flex justify-between items-center px-[5%] bg-green-300">
-        <div class="text-4xl front-bold text-white">
-            <h1>Landing page</h1>
+
+  <header>
+    <div class="container">
+      <img 
+        src="pic.jpeg" 
+        alt="Swetha"
+        class="profile-pic">
+      
+      <h1>Hi, I'm Swetha ♡</h1>
+      <div class="tagline">computer science engineering student</div>
+      
+      <div class="social-links">
+        <a href="#"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/swetha-thanika-808658341?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="https://www.instagram.com/meow_chan.__?igsh=eG5ldHcyenpxyju5"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>Hello! I'm a passionate frontend developer who loves to create clean and joyful user interfaces.</p>
+        <p>I enjoy working with HTML, CSS and UI/UX Designing. </p>
+        <p> As a passionate and detail-oriented developer, I specialize in creating intuitive and responsive web applications that deliver exceptional user experiences.</p>
+        <p>I transform ideas into engaging digital solutions. Let's collaborate to bring your vision to life!</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2>My Skills</h2>
+      <div class="card-container">
+        <div class="card">
+          <h3>Frontend</h3>
+          <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JAVASCRIPT</li>
+          </ul>
         </div>
-        <div class="navbar hidden md:flex">
-            <ul class="flex space-x-2">
-                <li class="px-4 py-2 rounded-lg text-white text-xl font-medium hover:bg-green-600 hover:text-white transition">Home</li>
-                <li class="px-4 py-2 rounded-lg text-white text-xl font-medium hover:bg-green-600 hover:text-white transition">About</li>
-                <li class="px-4 py-2 rounded-lg text-white text-xl font-medium hover:bg-green-600 hover:text-white transition">Sign up</li>
-            </ul>
+        <div class="card">
+          <h3>Design & Tools</h3>
+          <ul>
+            <li>Figma </li>
+            <li>UI/UX Basics</li>
+          </ul>
         </div>
-    </nav>
-    
+        <div class="card">
+          <h3>Others</h3>
+          <ul>
+            <li>Python </li>
+            <li>Java</li>
+            <li>Always learning </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Swetha</p>
+  </footer>
+
 </body>
 </html>
